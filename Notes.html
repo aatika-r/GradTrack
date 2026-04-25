@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Source: University of Michigan Brand Colors
+       https://brand.umich.edu/design-resources/colors/ -->
+
+  <title>GradTrack Notes</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <nav class="top-nav" aria-label="Main navigation">
+      <a href="index.html" class="logo">GradTrack</a>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Tasks</a></li>
+        <li><a href="notes.html" class="active-page">Notes</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content" class="container">
+    <section class="notes-page">
+      <h1>Study Notes</h1>
+      <p>Use this page for reminders, project ideas, office-hour questions, or quick class notes.</p>
+
+      <label for="notes-input">Your notes</label>
+      <textarea id="notes-input" class="large-notes" placeholder="Write notes here..."></textarea>
+
+      <div class="notes-actions">
+        <button id="save-notes-btn" type="button">Save Notes</button>
+        <button id="clear-notes-btn" class="secondary-button" type="button">Clear Notes</button>
+      </div>
+
+      <p id="notes-status" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <script src="notes.js"></script>
+</body>
+</html>
